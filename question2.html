@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+
+    <button id="start">시작</button>
+    <div class="numbers">
+    <span class="num">0</span>
+    <span class="num">0</span>
+    <span class="num">0</span>
+    </div>
+
+<script>
+    let start=document.getElementById('start');
+    let numbers=document.querySelectorAll(".num");
+    let click=[];
+    function randomNum(a){
+        return Math.floor(Math,random()*(a+1));
+    }
+    start.addEventListener("click",()=>{
+        click=[false,false,false];
+        num.forEach((b,time)=>{
+            setTimeout(() => {
+                b.innerHTML=randomNum(9);
+            },time*1000);
+        });
+    });
+    num.forEach((b,time) => {
+        if(click[i]){
+            return;
+        }
+        b.innerHTML=randomNum(2);
+        click[i]=true;
+    });
+
+
+</script>
+
+</body>
+</html>
